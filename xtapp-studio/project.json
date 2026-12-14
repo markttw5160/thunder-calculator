@@ -1,0 +1,301 @@
+{
+  "format": "xtapp-studio-project-archive",
+  "version": 1,
+  "project": {
+    "sourceProjectId": "bf6d5620-27f2-4bcf-9a8e-f25aacd0068a",
+    "name": "最雷霆的计算器",
+    "device": "x4_pro",
+    "manifest": {
+      "app_id": "hello_world-8181b920",
+      "display_name": "最雷霆的计算器",
+      "display_names": {
+        "zh": "科学计算器",
+        "en": "Scientific Calc"
+      },
+      "version": "1.0.3",
+      "api": "2.26",
+      "app_icon_s": "calc_icon",
+      "entry": "index.lua",
+      "display": {
+        "orientation": "system"
+      },
+      "author": "Mark",
+      "description": "1÷3 显示 1/3，√8 显示 2√2。为高考备考设计的精确值计算器：分数自动约分、根号保留最简式、含 π 保留 π；多按一次等号在精确值与小数之间切换。竖屏普通计算器，横屏全功能科学键盘，切换方向不丢算式。考场禁止携带计算器，本应用仅供平时练习与核对答案。",
+      "app_icon_l": "app_icon_l",
+      "preload_assets": [
+        "app_icon_l"
+      ]
+    },
+    "assetRefs": {
+      "app_icon_l": {
+        "bpp": 1,
+        "contentHash": "673a4cac91949eb23f0a8eeb7e2d6cf1334effb4e4714b6a269b88685b6ddf49",
+        "height": 150,
+        "key": "app_icon_l",
+        "origin": "uploaded",
+        "originalFileName": "app_icon_l.png",
+        "process": {
+          "backgroundRemoval": {
+            "enabled": false,
+            "seedX": null,
+            "seedY": null,
+            "seeds": [],
+            "tolerance": 32
+          },
+          "brightness": 0,
+          "bwEnabled": true,
+          "contrast": 0,
+          "crop": {
+            "aspect": "device",
+            "offsetX": 0,
+            "offsetY": 0,
+            "zoom": 1
+          },
+          "ditherAlgorithm": "threshold",
+          "ditherStrength": 0.65,
+          "flipX": false,
+          "flipY": false,
+          "gamma": 1,
+          "matteMode": "rectangle",
+          "rotation": 0,
+          "scaleH": 150,
+          "scaleW": 200,
+          "threshold": 128
+        },
+        "rawMime": "image/png",
+        "updatedAt": 1795160506229,
+        "width": 200
+      },
+      "calc_cover": {
+        "bpp": 1,
+        "contentHash": "78d4ff616b8bec16f968e31774e274f836c89b3dfa1235d8567fd0ddeda6cd79",
+        "height": 280,
+        "key": "calc_cover",
+        "origin": "generated",
+        "originalFileName": "calc_cover.svg",
+        "process": {
+          "backgroundRemoval": {
+            "enabled": true,
+            "seedX": null,
+            "seedY": null,
+            "seeds": [],
+            "tolerance": 32
+          },
+          "brightness": 0,
+          "bwEnabled": true,
+          "contrast": 0,
+          "crop": {
+            "aspect": "source",
+            "offsetX": 0,
+            "offsetY": 0,
+            "zoom": 1
+          },
+          "ditherAlgorithm": "floyd-steinberg",
+          "ditherStrength": 0.65,
+          "flipX": false,
+          "flipY": false,
+          "gamma": 1,
+          "generatedInkInverted": false,
+          "generatedMatteMode": "full",
+          "matteMode": "source-alpha",
+          "rotation": 0,
+          "scaleH": 280,
+          "scaleW": 400,
+          "threshold": 128
+        },
+        "rawMime": "image/svg+xml",
+        "updatedAt": 1795099074506,
+        "width": 400
+      },
+      "calc_icon": {
+        "bpp": 1,
+        "contentHash": "5d65e271d04f0b1856ee1fdf18ea4e88fa0c514dfeb8331114eabba324e955fb",
+        "height": 88,
+        "key": "calc_icon",
+        "origin": "generated",
+        "originalFileName": "calc_icon.svg",
+        "process": {
+          "backgroundRemoval": {
+            "enabled": true,
+            "seedX": null,
+            "seedY": null,
+            "seeds": [],
+            "tolerance": 32
+          },
+          "brightness": 0,
+          "bwEnabled": true,
+          "contrast": 0,
+          "crop": {
+            "aspect": "source",
+            "offsetX": 0,
+            "offsetY": 0,
+            "zoom": 1
+          },
+          "ditherAlgorithm": "floyd-steinberg",
+          "ditherStrength": 0.65,
+          "flipX": false,
+          "flipY": false,
+          "gamma": 1,
+          "generatedInkInverted": false,
+          "generatedMatteMode": "tight",
+          "matteMode": "source-alpha",
+          "rotation": 0,
+          "scaleH": 88,
+          "scaleW": 88,
+          "threshold": 128
+        },
+        "rawMime": "image/svg+xml",
+        "updatedAt": 1795098830930,
+        "width": 88
+      }
+    },
+    "folders": [],
+    "presentation": {
+      "storeCover": {
+        "key": "store_cover",
+        "mime": "image/png",
+        "width": 1200,
+        "height": 675,
+        "path": "presentation/store_cover.png"
+      }
+    }
+  },
+  "sourceFiles": [
+    "app/calc.lua",
+    "app/config.lua",
+    "app/format.lua",
+    "app/keypad_layout.lua",
+    "app/math.lua",
+    "app/parser.lua",
+    "app/render.lua",
+    "docs/store-listing.md",
+    "index.lua",
+    "lang/en.tsv",
+    "lang/zh.tsv",
+    "manifest.json"
+  ],
+  "assets": [
+    {
+      "key": "app_icon_l",
+      "width": 200,
+      "height": 150,
+      "bpp": 1,
+      "contentHash": "673a4cac91949eb23f0a8eeb7e2d6cf1334effb4e4714b6a269b88685b6ddf49",
+      "process": {
+        "backgroundRemoval": {
+          "enabled": false,
+          "seedX": null,
+          "seedY": null,
+          "seeds": [],
+          "tolerance": 32
+        },
+        "brightness": 0,
+        "bwEnabled": true,
+        "contrast": 0,
+        "crop": {
+          "aspect": "device",
+          "offsetX": 0,
+          "offsetY": 0,
+          "zoom": 1
+        },
+        "ditherAlgorithm": "threshold",
+        "ditherStrength": 0.65,
+        "flipX": false,
+        "flipY": false,
+        "gamma": 1,
+        "matteMode": "rectangle",
+        "rotation": 0,
+        "scaleH": 150,
+        "scaleW": 200,
+        "threshold": 128
+      },
+      "xicPath": "assets/xic/app_icon_l.xic",
+      "rawPath": "assets/raw/app_icon_l.png",
+      "rawType": "image/png",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "calc_cover",
+      "width": 400,
+      "height": 280,
+      "bpp": 1,
+      "contentHash": "78d4ff616b8bec16f968e31774e274f836c89b3dfa1235d8567fd0ddeda6cd79",
+      "process": {
+        "backgroundRemoval": {
+          "enabled": true,
+          "seedX": null,
+          "seedY": null,
+          "seeds": [],
+          "tolerance": 32
+        },
+        "brightness": 0,
+        "bwEnabled": true,
+        "contrast": 0,
+        "crop": {
+          "aspect": "source",
+          "offsetX": 0,
+          "offsetY": 0,
+          "zoom": 1
+        },
+        "ditherAlgorithm": "floyd-steinberg",
+        "ditherStrength": 0.65,
+        "flipX": false,
+        "flipY": false,
+        "gamma": 1,
+        "generatedInkInverted": false,
+        "generatedMatteMode": "full",
+        "matteMode": "source-alpha",
+        "rotation": 0,
+        "scaleH": 280,
+        "scaleW": 400,
+        "threshold": 128
+      },
+      "xicPath": "assets/xic/calc_cover.xic",
+      "rawPath": "assets/raw/calc_cover.bin",
+      "rawType": "image/svg+xml",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "calc_icon",
+      "width": 88,
+      "height": 88,
+      "bpp": 1,
+      "contentHash": "5d65e271d04f0b1856ee1fdf18ea4e88fa0c514dfeb8331114eabba324e955fb",
+      "process": {
+        "backgroundRemoval": {
+          "enabled": true,
+          "seedX": null,
+          "seedY": null,
+          "seeds": [],
+          "tolerance": 32
+        },
+        "brightness": 0,
+        "bwEnabled": true,
+        "contrast": 0,
+        "crop": {
+          "aspect": "source",
+          "offsetX": 0,
+          "offsetY": 0,
+          "zoom": 1
+        },
+        "ditherAlgorithm": "floyd-steinberg",
+        "ditherStrength": 0.65,
+        "flipX": false,
+        "flipY": false,
+        "gamma": 1,
+        "generatedInkInverted": false,
+        "generatedMatteMode": "tight",
+        "matteMode": "source-alpha",
+        "rotation": 0,
+        "scaleH": 88,
+        "scaleW": 88,
+        "threshold": 128
+      },
+      "xicPath": "assets/xic/calc_icon.xic",
+      "rawPath": "assets/raw/calc_icon.bin",
+      "rawType": "image/svg+xml",
+      "xicType": "application/x-xic"
+    }
+  ],
+  "exportedAt": "2026-12-14T07:19:31.699Z"
+}

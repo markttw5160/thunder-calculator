@@ -1,0 +1,96 @@
+# UI text: key<TAB>text; {name} is filled from the ctx.i18n:t params.
+keys.back	Back
+keys.ok	OK
+keys.left	Left
+keys.right	Right
+keys.up	UP
+keys.down	DOWN
+calc.unit_deg	Degrees
+calc.unit_rad	Radians
+calc.percent	Percent
+app.watermark	皓天科技
+calc.exact	Exact
+calc.decimal	Decimal
+calc.compact	Scientific
+calc.error	Error
+calc.full	Landscape keypad
+calc.to_landscape	Landscape
+calc.to_portrait	Portrait
+calc.ans	ANS
+switch.unit	Deg / Rad
+switch.deg	Degrees
+switch.rad	Radians
+sin.hint	Sine
+cos.hint	Cosine
+tan.hint	Tangent
+asin.hint	Arc sine
+acos.hint	Arc cosine
+atan.hint	Arc tangent
+ln.hint	Natural log
+log.hint	Common log
+sqrt.hint	Square root
+cbrt.hint	Cube root
+sq.hint	Square
+pow.hint	Power
+fact.hint	Factorial
+ans.hint	Last answer
+pi.hint	Pi
+e.hint	Euler number
+frac.hint	Fraction
+inv.hint	Inverse
+hist.hint	History
+award.hint	Exact / decimal
+ee.hint	Power of ten
+abs.hint	Absolute value
+page.more	More
+page.less	Common
+settings.title	Settings
+settings.start	Opening layout
+settings.start_portrait	Portrait
+settings.start_landscape	Landscape
+settings.format	Result form
+settings.frac	Fraction & radical
+settings.decimal	Decimal only
+settings.radical	Endless radicals
+settings.radical_exact	Simplest form
+settings.radical_decimal	Decimal
+settings.display	Show results as
+settings.exact_first	Exact
+settings.decimal_first	Decimal
+settings.unit	Trig unit
+settings.deg	Degrees
+settings.rad	Radians
+settings.precision	Significant digits
+settings.back	Done
+settings.more	More settings
+settings.page_common	Common
+settings.page_more	More
+settings.grouping	Digit grouping
+settings.key_hints	Key labels
+settings.about	About
+settings.about_open	Open
+settings.hints_on	Show
+settings.hints_off	Hide
+settings.on	On
+settings.off	Off
+settings.hint	Settings
+calc.settings	Settings
+settings.decimals	Decimals
+settings.dp_auto	Auto
+settings.keep	Keep last expression
+recip.hint	Reciprocal
+settings.keep_input	Keep last expression
+about.title	About
+about.name	Scientific Calc
+about.version	Version 1.0.0
+about.desc	An exact-value calculator for practice\n1÷3 shows 1/3, √8 shows 2√2\nPress = again to switch exact and decimal\nCalculators are banned in the exam hall
+settings.short	SET
+clear.hint	Clear
+del.hint	Delete
+pct.hint	Percent
+div.hint	Divide
+mul.hint	Multiply
+sub.hint	Minus
+add.hint	Plus
+dot.hint	Decimal point
+sign.hint	Sign
